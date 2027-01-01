@@ -20,7 +20,7 @@ klimbix_aiml/
 
 ## Student Marks Manager ( MINI PROJECT OF WEEK 1 )
 
-A simple, menu-driven Python console application built for **Week 1, Day 5** of the **K-Prep (Klimbix) AI/ML Bootcamp**. It brings together core Python concepts—variables, loops, conditionals, functions, lists, dictionaries, classes (OOP), file handling, and error handling—to manage student marks from the terminal.
+A simple, menu-driven Python console application built for **Week 1, Day 5** of the **K-Prep (Klimbix) AI/ML Bootcamp**. It brings together core Python concepts—variables, loops, conditionals, functions, lists, dictionaries, classes (OOP), file handling, and error handling to manage student marks from the terminal.
 
 ## Features
 
