@@ -19,5 +19,5 @@ class BankAccount:
             print(f"Withdrew: {amount}")
 
     def show_balance(self):
-        print(f"Current Balance: {self.bal}")
+        print(f"Current Balance: {self.bal}"}
 
